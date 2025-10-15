@@ -1,0 +1,259 @@
+ <!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>EL CLEMÓN</title>
+
+
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: url('IMG/cangrejo-mano.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <IMG class="logo" src="IMG/logo_trasparente.png" alt="Logo El Clemón">
+    <h1>EL CLEMÓN</h1>
+  </header>
+ 
+  <nav>
+    <a href="index.html">INICIO</a>
+    <a href="menu.html">MENÚ</a>
+    <a href="reservas.html">RESERVAS</a>
+    <a href="SOBRE_NOSOTROS.html">SOBRE NOSOTROS</a>
+    <a href="CONTACTACTANOS.html">CONTÁCTANOS</a>
+  </nav>
+
+
+
+
+  <section>
+    <h2>Desayunos</h2>
+    <p style="text-align: center; color: white;">Todos Incluyen Cafe Con Leche</p>
+    <div class="productos">
+      <div class="card">
+        <img src="IMG/huevosrebueltos.jpeg" alt="Huevos al gusto">
+        <h3>Huevos al gusto</h3>
+        <p>$12.000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Huevos al gusto', 12000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/arepaconhuevosrevueltos.jpeg" alt="Arepa con Huevos Revueltos">
+        <h3>Arepa con queso</h3>
+        <p>$10000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Arepa con Huevos Revueltos', 10000)">Añadir al
+          carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/arepa con queso.jpeg" alt="Arepa con Queso">
+        <h3>Arepa Asada con Queso</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Arepa Asada con Queso', 10000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/patacones con huevos.jpeg" alt="Patacones con huevos revueltos">
+        <h3>Patacones con Huevos Revueltos</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Patacones con Huevos Revueltos', 15000)">Añadir al
+          carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/wafles.jpeg" alt="Waffles">
+        <h3>Waffles</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Waffles', 15000)">Añadir al carrito</button>
+      </div>
+    </div>
+  </section>
+
+  <h2>Especiales De La Casa</h2>
+  <div class="productos">
+    <div class="card">
+      <img src="IMG/camaronessemiapanados.jpeg" alt="Camarones Semi Apanados">
+      <h3> camarones Semi Apanados</h3>
+      <p>$35000</p>
+      <button class="add-to-cart-btn" onclick="addToCart(' amarones Semi Apanados', 35000)">Añadir al carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/bandejadecocteldecamarones.jpeg" alt="Bandeja de Coctel de Camarones más Patacones">
+      <h3> Bandeja de Coctel de Camarones más Patacones</h3>
+      <p>$70000</p>
+      <button class="add-to-cart-btn" onclick="addToCart('Bandeja de Coctel de Camarones más Patacones ', 70000)">Añadir
+        al carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/camaronesaloclemon.jpeg" alt="Camarones Alo Clemón">
+      <h3> Camarones Alo Clemón</h3>
+      <p>$35000</p>
+      <button class="add-to-cart-btn" onclick="addToCart(' Camarones Alo Clemón', 35000)">Añadir al carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/camaronesdelacasa.jpeg" alt="Camarones con Salsa Especial de la casa">
+      <h3>Camarones con Salsa Especial de la casa</h3>
+      <p>$35000</p>
+      <button class="add-to-cart-btn" onclick="addToCart('Camarones Con Salsa Especial de la Casa', 35000)">Añadir al
+        carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/cocteldecamarones.jpeg" alt="Cóctel de Camarón más Patacones Sencillo">
+      <h3>Cóctel de Camarón más Patacones Sencillo</h3>
+      <p>$25000</p>
+      <button class="add-to-cart-btn" onclick="addToCart(' Cóctel de Camarón más Patacones Sencillo', 25000)">Añadir al
+        carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/langosta.png" alt="Langosta Gratinada ">
+      <h3> Langosta Gratinada</h3>
+      <p>$70000</p>
+      <button class="add-to-cart-btn" onclick="addToCart(' Langosta Gratinada', 70000)">Añadir al carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/sierra.jpeg" alt="Sierra Frita">
+      <h3>Sierra Frita</h3>
+      <p>$35000</p>
+      <button class="add-to-cart-btn" onclick="addToCart(' Sierra Frita', 35000)">Añadir al carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/camaron piñero.png" alt="Camarón Piñero">
+      <h3>Camarón Piñero</h3>
+      <p>$35000</p>
+      <button class="add-to-cart-btn" onclick="addToCart('Camarón Piñero', 35000)">Añadir al carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/lomoderesasado.jpeg" alt="Lomo de Res mas Patacones y arroz">
+      <h3>Lomo de Res mas Patacones y arroz</h3>
+      <p>$35000</p>
+      <button class="add-to-cart-btn" onclick="addToCart('Lomo de Res mas Patacones y arroz', 35000)">Añadir al
+        carrito</button>
+    </div>
+    <div class="card">
+      <img src="IMG/pastas con camarones.jpeg" alt="Pastas con Camarones">
+      <h3>Pastas con Camarones</h3>
+      <p>$40000</p>
+      <button class="add-to-cart-btn" onclick="addToCart('Pastas con Camarones', 40000)">Añadir al carrito</button>
+    </div>
+  </div>
+
+  <section>
+    <h2>Cenas</h2>
+    <div class="productos">
+      <div class="card">
+        <img src="IMG/bocadodemar.jpeg" alt="Bocado de Mar">
+        <h3>Bocado de Mar</h3>
+        <p>$25000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Bocado de Mar', 25000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/chorizo.png" alt="chorizo de la Casa">
+        <h3>chorizo de la Casa</h3>
+        <p>$20000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('chorizo de la Casa', 20000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/muslos de pollo con patacones.jpeg" alt="Muslos de pollo con Patacones">
+        <h3>Muslos de pollo con Patacones</h3>
+        <p>$20000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Muslos de pollo con Patacones', 20000)">Añadir al
+          carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/pastas con camarones gratinadas.jpeg" alt="Pastas con Camarones Gratinadas">
+        <h3>Pastas con Camarones Gratinadas</h3>
+        <p>$25000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Pastas con Camarones Gratinadas', 25000)">Añadir al
+          carrito</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Bebidas</h2>
+    <div class="productos">
+      <div class="card">
+        <img src="IMG/limonadaespecial.jpeg" alt="Limonada Especial">
+        <h3>Limonada Especial</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Limonada Especial', 15000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/michelada.jpeg" alt="Michelada">
+        <h3>Michelada</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Michelada', 15000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/micheladadecorombolo.jpeg" alt="Michelada de Corombolo">
+        <h3>Michelada de Corombolo</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Michelada de Corombolo', 15000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/piñacolada.jpeg" alt="Piñacolada">
+        <h3>Piñacolada</h3>
+        <p>$25000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Piñacolada', 25000)">Añadir al carrito</button>
+      </div>
+      <div class="card">
+        <img src="IMG/micheladamenta.jpeg" alt="Michelada Amentolada">
+        <h3>Michelada Amentolada</h3>
+        <p>$15000</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Michelada Amentolada', 15000)">Añadir al carrito</button>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script>
+    function addToCart(nombre, precio) {
+      alert("¡Agregaste al carrito: " + nombre + " por $" + precio.toLocaleString() + "!");
+    }
+  </script>
+
+
+  <footer>
+    <p>&copy; 2025 El Clemón. Todos los derechos reservados.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/573122729529" target="_blank" title="Chatea con nosotros por WhatsApp">
+    <img src="IMG/icono.jpg" alt="WhatsApp">
+  </a>
+
+  <script>
+
+    function addToCart(nombre, precio) {
+      // Mensaje emergente
+      alert("¡Agregaste al carrito: " + nombre + " por $" + precio.toLocaleString() + "!");
+
+      // Crear animación de burbujas
+      const button = event.target;
+      for (let i = 0; i < 3; i++) {
+        const burbuja = document.createElement("span");
+        burbuja.classList.add("burbuja");
+        burbuja.style.left = (50 + (Math.random() * 40 - 20)) + "%";
+        burbuja.style.width = burbuja.style.height = (10 + Math.random() * 10) + "px";
+        button.appendChild(burbuja);
+
+        setTimeout(() => burbuja.remove(), 1000);
+      }
+    }
+  </script>
+
+</body>
+
+</html>
+
+
+ 
+</body>
+</html>

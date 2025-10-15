@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio - El Clemón</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('IMG/fondo_3.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+    }
+  </style>
+
+  <header>
+    <IMG class="logo" src="IMG/logo_trasparente.png" alt="Logo El Clemón"> 
+    <h1>EL CLEMÓN</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">INICIO</a>
+    <a href="menu.html">MENÚ</a>
+    <a href="reservas.html">RESERVAS</a>
+    <a href="SOBRE_NOSOTROS.html">SOBRE NOSOTROS</a>
+    <a href="CONTACTACTANOS.html">CONTÁCTANOS</a>
+  </nav>
+
+  <section class="hero">
+    <h1>BIENVENIDOS A LA PÁGINA DE EL CLEMÓN</h1>
+    <p>UN RINCÓN DE SABORES FRENTE AL MAR</p>
+    <button onclick="redirigirReserva()">¡Reserva Ahora!</button>
+  </section>
+
+  <section class="contenido">
+    <h2>DELEITATE CON NUESTROS SABORES</h2>
+    <p>En El Clemón encontrarás una experiencia gastronómica única con lo mejor de la cocina local y el ambiente
+      caribeño.</p>
+
+    <div class="video">
+      <video src="IMG/video-mango.mp4" autoplay loop muted playsinline controls></video>
+      <video src="IMG/video_comida.mp4" autoplay loop muted playsinline controls></video>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 El Clemón. Todos los derechos reservados.</p>
+    <p id="hora">Cargando hora...</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Mensaje de bienvenida al cargar la página
+    window.onload = function () {
+      setTimeout(function () {
+        alert("¡Bienvenido a El Clemón! dale aceptar para ver nuestro contenido.");
+      }, 1000);
+    };
+
+    // Botón de reserva
+    function redirigirReserva() {
+      alert("Redirigiendo a la sección de reservas...");
+      window.location.href = "RESERVAS.html";
+    }
+
+    // Reloj en tiempo real
+    function actualizarHora() {
+      const ahora = new Date();
+      const hora = ahora.toLocaleTimeString();
+      document.getElementById('hora').textContent = "Hora actual: " + hora;
+    }
+
+    setInterval(actualizarHora, 1000);
+    actualizarHora();
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservas - El Clemón</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('IMG/logo_trasparente.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>EL CLEMÓN</h1>
+  </header>
+
+   <nav>
+    <a href="index.html">INICIO</a>
+    <a href="menu.html">MENÚ</a>
+    <a href="reservas.html">RESERVAS</a>
+    <a href="SOBRE_NOSOTROS.html">SOBRE NOSOTROS</a>
+    <a href="CONTACTACTANOS.html">CONTÁCTANOS</a>
+  </nav>
+
+
+  <div class="container">
+    <div class="content">
+      <h2>Reserva tu Mesa</h2>
+      <form id="reservaForm">
+        <label for="name">Nombre completo:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Número de contacto:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="date">Fecha de la reserva:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Hora:</label>
+        <input type="time" id="time" name="time" required>
+
+        <label for="guests">Número de personas:</label>
+        <select id="guests" name="guests" required>
+          <option value="">Selecciona</option>
+          <option value="1">1 persona</option>
+          <option value="2">2 personas</option>
+          <option value="3">3 personas</option>
+          <option value="4">4 personas</option>
+          <option value="5">5 o más</option>
+        </select>
+
+        <label for="message">Comentarios adicionales:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Ej. ¿Mesa frente al mar?"></textarea>
+
+        <button type="submit">Reservar</button>
+      </form>
+      <div class="confirmation" id="confirmacion">¡Gracias por tu reserva! Te contactaremos pronto.</div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 El Clemón. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- JavaScript Mejorado -->
+  <script>
+    const form = document.getElementById('reservaForm');
+    const confirmacion = document.getElementById('confirmacion');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // Validar campos
+      const nombre = form.name.value.trim();
+      const correo = form.email.value.trim();
+      const telefono = form.phone.value.trim();
+      const fecha = form.date.value;
+      const hora = form.time.value;
+      const personas = form.guests.value;
+
+      if (!nombre || !correo || !telefono || !fecha || !hora || !personas) {
+        alert('Por favor, completa todos los campos obligatorios.');
+        return;
+      }
+
+      const reserva = {
+        nombre,
+        correo,
+        telefono,
+        fecha,
+        hora,
+        personas,
+        mensaje: form.message.value.trim(),
+        timestamp: new Date().toISOString()
+      };
+
+      // Guardar en localStorage (temporal)
+      localStorage.setItem('ultimaReserva', JSON.stringify(reserva));
+
+      // Mostrar mensaje de confirmación
+      form.reset();
+      confirmacion.style.display = 'block';
+
+      // Ocultar después de 5 segundos
+      setTimeout(() => {
+        confirmacion.style.display = 'none';
+      }, 5000);
+
+      // Puedes enviar aquí a una API o Google Sheets más adelante
+      console.log("Reserva guardada:", reserva);
+    });
+
+    // Mostrar reserva previa si existía (solo por consola)
+    window.addEventListener('load', () => {
+      const previa = localStorage.getItem('ultimaReserva');
+      if (previa) {
+        console.log("Última reserva cargada:", JSON.parse(previa));
+      }
+    });
+  </script>
+
+</body>
+
+</html>
